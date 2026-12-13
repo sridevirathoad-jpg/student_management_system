@@ -1,0 +1,53 @@
+ 
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="login-container">
+
+    <div class="login-card">
+
+        <div class="login-icon">
+            🎓
+        </div>
+
+        <h2>Admin Login</h2>
+        <p>Welcome to Student Management System</p>
+
+        <form method="POST" action="{{ url_for('login') }}">
+
+            <div class="mb-3">
+                <label class="form-label">Username</label>
+                <input
+                    type="text"
+                    name="username"
+                    class="form-control"
+                    placeholder="Enter username"
+                    required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Password</label>
+                <input
+                    type="password"
+                    name="password"
+                    class="form-control"
+                    placeholder="Enter password"
+                    required>
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100">
+                Login
+            </button>
+
+        </form>
+
+        <p class="login-footer">
+            Student Management System
+        </p>
+
+    </div>
+
+</div>
+
+{% endblock %}

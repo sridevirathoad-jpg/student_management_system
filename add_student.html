@@ -1,0 +1,55 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h3>Add New Student</h3>
+
+<form method="POST">
+
+    <input name="name" class="form-control mb-3"
+           placeholder="Full Name" required>
+
+    <input name="usn" class="form-control mb-3"
+           placeholder="USN" required>
+
+    <input name="email" type="email"
+           class="form-control mb-3"
+           placeholder="Email" required>
+
+    <input name="phone" class="form-control mb-3"
+           placeholder="Phone Number">
+
+    <select name="gender" class="form-control mb-3">
+        <option value="">Select Gender</option>
+        <option>Male</option>
+        <option>Female</option>
+        <option>Other</option>
+    </select>
+
+    <select name="department" class="form-control mb-3">
+        <option value="">Select Department</option>
+        <option>CSE</option>
+        <option>AIML</option>
+        <option>ECE</option>
+        <option>EEE</option>
+        <option>ME</option>
+        <option>CIVIL</option>
+    </select>
+
+    <input type="number" name="semester"
+           class="form-control mb-3"
+           placeholder="Semester" min="1" max="8">
+
+    <input type="number" name="admission_year"
+           class="form-control mb-3"
+           placeholder="Admission Year">
+
+    <textarea name="address"
+              class="form-control mb-3"
+              placeholder="Address"></textarea>
+
+    <button class="btn btn-primary">Save Student</button>
+
+</form>
+
+{% endblock %}

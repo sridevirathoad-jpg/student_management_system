@@ -1,0 +1,42 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h3>Edit Student</h3>
+
+<form method="POST">
+
+    <input name="name" class="form-control mb-3"
+           value="{{ student.name }}" required>
+
+    <input name="usn" class="form-control mb-3"
+           value="{{ student.usn }}" required>
+
+    <input name="email" type="email"
+           class="form-control mb-3"
+           value="{{ student.email }}" required>
+
+    <input name="phone" class="form-control mb-3"
+           value="{{ student.phone or '' }}">
+
+    <input name="gender" class="form-control mb-3"
+           value="{{ student.gender or '' }}">
+
+    <input name="department" class="form-control mb-3"
+           value="{{ student.department or '' }}">
+
+    <input type="number" name="semester"
+           class="form-control mb-3"
+           value="{{ student.semester or '' }}">
+
+    <input type="number" name="admission_year"
+           class="form-control mb-3"
+           value="{{ student.admission_year or '' }}">
+
+    <textarea name="address" class="form-control mb-3">{{ student.address or '' }}</textarea>
+
+    <button class="btn btn-success">Update Student</button>
+
+</form>
+
+{% endblock %}
